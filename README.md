@@ -88,9 +88,12 @@ Measured on an isolated non-root Linux lab (`x86_64`, Ubuntu 26.04.1 LTS, 24 thr
 
 ## Documentation
 - [BENCHMARKS.md](BENCHMARKS.md): full benchmark protocol and raw observed results
-- [CHANGELOG.md](CHANGELOG.md): release notes for `v0.1.0`
-- [docs/THREAT_MODEL.md](docs/THREAT_MODEL.md): isolation model and security boundaries
-- [CONTRIBUTING.md](CONTRIBUTING.md) · [SECURITY.md](SECURITY.md) · [RELEASING.md](RELEASING.md) · [LICENSE](LICENSE) (Apache-2.0)
+- [docs/FEASIBILITY.md](docs/FEASIBILITY.md): K3s vs k0s decision and host prerequisites
+- [docs/LIFECYCLE.md](docs/LIFECYCLE.md): start, status, and stop lifecycle notes
+- [docs/VERSIONS.md](docs/VERSIONS.md): pinned Kubernetes version profiles
+- [docs/HELLO-WORLD.md](docs/HELLO-WORLD.md): localhost Hello World service details
+- [docs/CLEANUP.md](docs/CLEANUP.md): clean teardown and `down --purge` notes
+- [CONTRIBUTING.md](CONTRIBUTING.md) · [LICENSE](LICENSE) (Apache-2.0)
 
 ## Acknowledgments
 - Built under the **GoDisai** and **Kaniyam Foundation** open source internship in response to [TossHack26 Problem Statement #24](https://github.com/tossconf/TossHack26-ProblemStatements/issues/24).
